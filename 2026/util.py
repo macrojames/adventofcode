@@ -21,6 +21,16 @@ def read_input_lines_no_strip(day, sample_mode, part=1):
     return [_.replace("\n", "") for _ in open_input(day, sample_mode, part).readlines()]
 
 
+def read_grids(day, sample_mode, part=1):
+    return [
+        [list(line) for line in grid.splitlines()] for grid in open_input(day, sample_mode, part).read().split("\n\n")
+    ]
+
+
+def grid_to_set(grid, value="#") -> set[tuple[int, int]]:
+    return {(y, x) for y, row in enumerate(grid) for x, v in enumerate(row) if v == value}
+
+
 def read_input_raw(day, sample_mode, part=1):
     return open_input(day, sample_mode, part).read()
 
