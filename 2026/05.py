@@ -29,8 +29,6 @@ def solve(data, depth, start=0, unlimited=False):
 
 
 def part1(data):
-    global visited
-    visited = set()
     return sum(solve(data, 3))
 
 
