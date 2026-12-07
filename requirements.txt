@@ -1,5 +1,4 @@
 numpy
 colorama
-advent-of-code-data
-austin-dist
 shapely
+z3-solver
