@@ -2,3 +2,4 @@ numpy
 colorama
 shapely
 z3-solver
+networkx[default]
